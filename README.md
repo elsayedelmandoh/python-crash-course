@@ -16,6 +16,8 @@ Working through the Python Crash Course book, chapter by chapter, in notebooks.
 
 Run the script with `python main.py`; the notebooks are meant to be read and re-run cell by cell.
 
+Hugging Face: [tic-tac-toe](https://huggingface.co/spaces/elsayedelmandoh/tic-tac-toe) - the Space behind the demo.
+
 ## Author
 
 Developed by
